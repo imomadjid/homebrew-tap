@@ -15,7 +15,13 @@ Then open Macswell from your Applications folder.
 ## Update
 
 ```bash
-brew upgrade --cask macswell
+brew update && brew upgrade --cask macswell
+```
+
+If Homebrew refuses because of an "untrusted tap", run this once and update again:
+
+```bash
+brew trust --cask imomadjid/tap/macswell
 ```
 
 ## Uninstall
