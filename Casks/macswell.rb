@@ -7,7 +7,6 @@ cask "macswell" do
   desc "Small 3D cat that lives on the desktop and chases the pointer"
   homepage "https://github.com/imomadjid/homebrew-tap"
 
-  auto_updates true
   depends_on arch: :arm64
   depends_on macos: :tahoe
 
