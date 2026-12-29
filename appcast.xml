@@ -1,0 +1,23 @@
+<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Macswell</title>
+        <sparkle:bundleIdentifier>local.macswell</sparkle:bundleIdentifier>
+        <item>
+            <title>0.1.287</title>
+            <pubDate>Tue, 29 Dec 2026 13:06:21 +0700</pubDate>
+            <sparkle:version>287</sparkle:version>
+            <sparkle:shortVersionString>0.1.287</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- Macswell now updates itself. You can turn that off in Settings, on the About page.
+- The About page shows your version, and who is behind Macswell.
+]]></description>
+            <enclosure url="https://github.com/imomadjid/homebrew-tap/releases/download/macswell-0.1.287/Macswell-0.1.287.zip" length="7264807" type="application/octet-stream" sparkle:edSignature="Bl97+CQiZvwn68HUv9zAPgtUd6I5cofsbM4lK7j7igTH0FbJn6MhXMeh5bJVf56MC8CowqLKx/Ki4b8zLH9UBw=="></enclosure>
+        </item>
+    </channel>
+</rss><!-- sparkle-signatures:
+edSignature: QWEE53f/tNHVXncsIGX8bdglHBKquUhWdqdAxNv71SyJTjjCNtC9WDI20Xrux13lvcs/R0KrJU9c/17BNQyQAQ==
+length: 1447
+-->
