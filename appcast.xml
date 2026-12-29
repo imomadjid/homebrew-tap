@@ -5,19 +5,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Macswell</title>
         <sparkle:bundleIdentifier>local.macswell</sparkle:bundleIdentifier>
         <item>
-            <title>0.1.287</title>
-            <pubDate>Tue, 29 Dec 2026 13:06:21 +0700</pubDate>
-            <sparkle:version>287</sparkle:version>
-            <sparkle:shortVersionString>0.1.287</sparkle:shortVersionString>
+            <title>0.1.294</title>
+            <pubDate>Tue, 29 Dec 2026 14:16:40 +0700</pubDate>
+            <sparkle:version>294</sparkle:version>
+            <sparkle:shortVersionString>0.1.294</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- Macswell now updates itself. You can turn that off in Settings, on the About page.
-- The About page shows your version, and who is behind Macswell.
+            <description sparkle:format="markdown"><![CDATA[- The settings are tidier: Play is now part of Behavior, right next to the demo it belongs with.
+- Checking for updates now shows right on the About page, without an extra window.
+- If you're offline, Macswell tries again an hour later instead of the next day.
+- "Restart to Update" and "Check Now" no longer get stuck.
+- The credits on the About page now have pictures.
 ]]></description>
-            <enclosure url="https://github.com/imomadjid/homebrew-tap/releases/download/macswell-0.1.287/Macswell-0.1.287.zip" length="7264807" type="application/octet-stream" sparkle:edSignature="Bl97+CQiZvwn68HUv9zAPgtUd6I5cofsbM4lK7j7igTH0FbJn6MhXMeh5bJVf56MC8CowqLKx/Ki4b8zLH9UBw=="></enclosure>
+            <enclosure url="https://github.com/imomadjid/homebrew-tap/releases/download/macswell-0.1.294/Macswell-0.1.294.zip" length="7298570" type="application/octet-stream" sparkle:edSignature="oJBBUm2JsfXzG0RWapKVqmuEmsBIMs6hsTO1cKr55fmdvRnmYpv116BZMn2+tT7zazA8KSTCvQCJt18AvlhdDw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: QWEE53f/tNHVXncsIGX8bdglHBKquUhWdqdAxNv71SyJTjjCNtC9WDI20Xrux13lvcs/R0KrJU9c/17BNQyQAQ==
-length: 1447
+edSignature: YQhxXFGe/naQnn2Wyu15gZU0PVZOoFWdaWlmBpcUB8lKICyTvg9JMON1R7TdjRG26ZUP40zCs0cZi+kQSaspBQ==
+length: 1668
 -->
