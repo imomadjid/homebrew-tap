@@ -1,6 +1,6 @@
 cask "macswell" do
-  version "0.1.270"
-  sha256 "34d9937b5af3b96247075060ad73f3f9fff71a36d15242ad1e7f43a22c89bb03"
+  version "0.1.285"
+  sha256 "272f515afdde52c1f398598de76dfca3006672924fdc40005a543520550aa1e5"
 
   url "https://github.com/imomadjid/homebrew-tap/releases/download/macswell-#{version}/Macswell-#{version}.zip"
   name "Macswell"
