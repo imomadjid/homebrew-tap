@@ -14,6 +14,10 @@ Then open Macswell from your Applications folder.
 
 ## Update
 
+Macswell updates itself. You can turn that off in Settings, on the About page.
+
+If you have a version before 0.1.287, update it once with Homebrew:
+
 ```bash
 brew update && brew upgrade --cask macswell
 ```
