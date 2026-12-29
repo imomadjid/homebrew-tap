@@ -5,22 +5,23 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Macswell</title>
         <sparkle:bundleIdentifier>local.macswell</sparkle:bundleIdentifier>
         <item>
-            <title>0.1.294</title>
-            <pubDate>Tue, 29 Dec 2026 14:16:40 +0700</pubDate>
-            <sparkle:version>294</sparkle:version>
-            <sparkle:shortVersionString>0.1.294</sparkle:shortVersionString>
+            <title>0.1.300</title>
+            <pubDate>Tue, 29 Dec 2026 21:44:13 +0700</pubDate>
+            <sparkle:version>300</sparkle:version>
+            <sparkle:shortVersionString>0.1.300</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- The settings are tidier: Play is now part of Behavior, right next to the demo it belongs with.
-- Checking for updates now shows right on the About page, without an extra window.
-- If you're offline, Macswell tries again an hour later instead of the next day.
-- "Restart to Update" and "Check Now" no longer get stuck.
-- The credits on the About page now have pictures.
+            <description sparkle:format="markdown"><![CDATA[- Your cat from photos looks much more like your cat: spots keep their real shapes, tabby stripes are easier to see, and colors blend softly where they do in the fur.
+- White, silver, orange, ragdoll and odd-eyed cats come out better, too.
+- Making a cat from photos no longer needs Apple Intelligence.
+- The settings and the introduction now tell you which photos help most.
+- Your photos are read about twice as fast.
+- Changing your cat’s colors by hand is simpler, and undo still works after a restart.
 ]]></description>
-            <enclosure url="https://github.com/imomadjid/homebrew-tap/releases/download/macswell-0.1.294/Macswell-0.1.294.zip" length="7298570" type="application/octet-stream" sparkle:edSignature="oJBBUm2JsfXzG0RWapKVqmuEmsBIMs6hsTO1cKr55fmdvRnmYpv116BZMn2+tT7zazA8KSTCvQCJt18AvlhdDw=="></enclosure>
+            <enclosure url="https://github.com/imomadjid/homebrew-tap/releases/download/macswell-0.1.300/Macswell-0.1.300.zip" length="7347073" type="application/octet-stream" sparkle:edSignature="1LxWEKPWJs9rF28ohoqXxF+xQQVGkQBtEVJa+HelV6jS01hGJKcD6EVAfyCfIPi5GUXveoCrCLmSE/W+/6GcAA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: YQhxXFGe/naQnn2Wyu15gZU0PVZOoFWdaWlmBpcUB8lKICyTvg9JMON1R7TdjRG26ZUP40zCs0cZi+kQSaspBQ==
-length: 1668
+edSignature: xwTCt3zgyTYQOQ82nJ2MNl7kWjz8QjUkes9eINwlCy10BMMFVx3tAeyghOTGvPVdEc2aqaAarv3f5wBR5YulBw==
+length: 1806
 -->
