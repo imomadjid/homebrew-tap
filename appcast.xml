@@ -5,19 +5,19 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Macswell</title>
         <sparkle:bundleIdentifier>local.macswell</sparkle:bundleIdentifier>
         <item>
-            <title>0.1.311</title>
-            <pubDate>Wed, 30 Dec 2026 10:47:52 +0700</pubDate>
-            <sparkle:version>311</sparkle:version>
-            <sparkle:shortVersionString>0.1.311</sparkle:shortVersionString>
+            <title>0.1.313</title>
+            <pubDate>Wed, 30 Dec 2026 13:08:05 +0700</pubDate>
+            <sparkle:version>313</sparkle:version>
+            <sparkle:shortVersionString>0.1.313</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- Make your cat chonky! There's a new Chonk slider on the Appearance page, right below the live preview. It works for every coat, and for your own cat, too.
-- Everything about your own cat is now in one place, right below the coats.
+            <description sparkle:format="markdown"><![CDATA[- Your own cat looks more like the real one. Brown cats with white no longer turn out grey, and photos on your lap or upside down no longer put the white in the wrong place. To see it on your cat, reset it on the Appearance page and add your photos again.
+- A chonky cat lands softly, and his stripes stay whole as he curls up.
 ]]></description>
-            <enclosure url="https://github.com/imomadjid/homebrew-tap/releases/download/macswell-0.1.311/Macswell-0.1.311.zip" length="7398230" type="application/octet-stream" sparkle:edSignature="tW82ibTVLnuRfKyClclqCgkdUf4pZWNrS1BeP6BYGLpAmTSeHAnREJBaOI9S4aE8Jq6bcTH/1RZdVwM7MPzuBg=="></enclosure>
+            <enclosure url="https://github.com/imomadjid/homebrew-tap/releases/download/macswell-0.1.313/Macswell-0.1.313.zip" length="7401486" type="application/octet-stream" sparkle:edSignature="qYYpl4YmvtIrrO8jSlNeUViJ3r0QsoBYnttsSHyXROG0SAZOG4zJs68IRRgIcyPVjeOt1rb+wrbdh9KAgozMDQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: lezXG8jX4L4DtOb/DU4H69ABK4byUGR+6mpYrqNx4t5UnPALN59fgLtRgvyAFKhkB6wG02dVfhvmbU6V0bvbAw==
-length: 1530
+edSignature: 9B+dOhDxYULypFEehK21FBt4GoJ8XBS2DC1cpevCEXIs4fP59swNoS5kVCO0KqX1RmDKdeOFVCSDcdM0O/DxCA==
+length: 1625
 -->
