@@ -5,18 +5,19 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Macswell</title>
         <sparkle:bundleIdentifier>local.macswell</sparkle:bundleIdentifier>
         <item>
-            <title>0.1.315</title>
-            <pubDate>Wed, 30 Dec 2026 13:32:16 +0700</pubDate>
-            <sparkle:version>315</sparkle:version>
-            <sparkle:shortVersionString>0.1.315</sparkle:shortVersionString>
+            <title>0.1.317</title>
+            <pubDate>Wed, 30 Dec 2026 18:21:22 +0700</pubDate>
+            <sparkle:version>317</sparkle:version>
+            <sparkle:shortVersionString>0.1.317</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- New versions are easier to spot. When one is ready, you'll see it at the bottom of the settings sidebar and at the top of the menu, with one click to update.
+            <description sparkle:format="markdown"><![CDATA[- Your cat stays awake with you. He settles down and watches your pointer first, and only falls asleep once you've been away for a few minutes.
+- Get back to work, and he wakes up too.
 ]]></description>
-            <enclosure url="https://github.com/imomadjid/homebrew-tap/releases/download/macswell-0.1.315/Macswell-0.1.315.zip" length="7408894" type="application/octet-stream" sparkle:edSignature="RlRzzJv3Aa99uMemtnSHmVpVl/xCN//31kJ6RWuY1pBDiCnQzW9bUwaTZ/g/kVhGrMlKrD71QhbcNFYq8mX9BQ=="></enclosure>
+            <enclosure url="https://github.com/imomadjid/homebrew-tap/releases/download/macswell-0.1.317/Macswell-0.1.317.zip" length="7425199" type="application/octet-stream" sparkle:edSignature="LBpyn0DuKtMFi/bB28Ouj+GD7xQHQfDe2ia7BZ1NWfVPfvy1q0aGQCTaMNDknSV0vjrFSy7U+0ZzgfXHmTwICg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: oKiy4If8bB0DmtyfT09qpqv6zC4VJ9LcVRCjdojh6F495p2kwrbG2WMxF0wJpGieSgtvO8EQd1OhNn6lSDzJAw==
-length: 1457
+edSignature: Cc0YZKZlPK4DMV6CYq5hTk/WmyGazCfB3ZTXDJwEL/CENtF1QTqIx75pS1L6xcHJildP95x1enTcPk/r59WEDw==
+length: 1482
 -->
